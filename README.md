@@ -5,16 +5,16 @@ high-performance, and customizable web applications.
 Expert in Angular, RxJS, PWA, and Angular Universal, with hands-on knowledge of React and Next.js.
 Skilled in developing large-scale enterprise management panels
 
-Recently, I have also started focusing on back-end development with GO Lang and have been working on back-end projects for about 6 months.
+Nearly two years , I have also started focusing on back-end development with GO Lang and have been working on back-end projects.
 
 ---
 
-## ⚙️ Tech & Tools  
-HTML · CSS · JS · SASS / SCSS / LESS · Bootstrap · Tailwind · TypeScript · jQuery · Angular · primeNg · Angular Universal · RxJS  . React . NextJs . Docker . Git . Jira 
+## ⚙️ Front-end Tech & Tools  
+HTML · CSS · JS . TS · SASS / SCSS / LESS · Bootstrap · Tailwind · jQuery · Angular · primeNg · Angular Universal · RxJS  . NgRx . React . NextJs . Redux . Zustand . React Query . Axios . Zod . React Hook Form . GSAP . Franer Motion
 
 ---
-## ⚙️ New Tech & Tools  
- Go . Rest API . Echo . Fiber . SQL . MongoDB . Redis . Python
+## ⚙️  Backend Tech & Tools  
+Go . Rest API . Echo . Fiber . MySQL . MongoDB . Python(basic) . Cassandra(schema design) . Apache . Kafka . Redis . indexing . query optimization . Distributed Systems . Microservices . REST APIs . Event-driven Design . Domain-Driven Design (DDD . Docker . CI/CD pipelines 
 ---
 
 ---
